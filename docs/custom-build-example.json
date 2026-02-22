@@ -1,0 +1,27 @@
+{
+  "success": true,
+  "layers": [
+    [
+      { "type": "2x4", "x": 0, "y": 0, "rotation": 0 },
+      { "type": "2x4", "x": 2, "y": 0, "rotation": 0 },
+      { "type": "2x4", "x": 4, "y": 0, "rotation": 0 }
+    ],
+    [
+      { "type": "2x4", "x": 0, "y": 0, "rotation": 90 },
+      { "type": "2x4", "x": 2, "y": 0, "rotation": 0 },
+      { "type": "2x4", "x": 4, "y": 0, "rotation": 90 }
+    ],
+    [
+      { "type": "2x4", "x": 0, "y": 0, "rotation": 0 },
+      { "type": "2x4", "x": 2, "y": 0, "rotation": 0 },
+      { "type": "2x4", "x": 4, "y": 0, "rotation": 0 }
+    ]
+  ],
+  "error": null,
+  "metadata": {
+    "voxel_dimensions": [6, 4, 3],
+    "total_bricks": 9,
+    "attempts": 1,
+    "description": "Custom build"
+  }
+}

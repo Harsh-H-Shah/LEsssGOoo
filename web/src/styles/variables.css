@@ -1,0 +1,51 @@
+:root {
+  /* Core Meme Brand Colors (Pop Art) */
+  --lego-red: #ff3366;
+  --lego-yellow: #ffde00;
+  --lego-blue: #00e5ff;
+  --lego-green: #00ff66;
+  --lego-purple: #b000ff;
+  --lego-white: #ffffff;
+  --lego-black: #000000;
+
+  /* App Backgrounds */
+  --bg-primary: #f8fafc; /* Minimalist slate-white base */
+  --bg-secondary: #e2e8f0; /* Subtle grid color */
+
+  /* Neo-Brutalism System */
+  --brutal-bg: #ffffff;
+  --brutal-bg-hover: #f0f0f0;
+  --brutal-border: 3px solid #000000;
+  --brutal-border-light: 2px dashed #000000;
+  --brutal-shadow: 6px 6px 0px 0px #000000;
+  --brutal-shadow-hover: 8px 8px 0px 0px #000000;
+  --brutal-shadow-active: 2px 2px 0px 0px #000000;
+
+  /* Semantic Colors */
+  --color-primary: var(--lego-red);
+  --color-text-main: #000000; 
+  --color-text-muted: #444444;
+
+  /* Typography */
+  --font-comic: 'Bangers', 'Comic Sans MS', cursive;
+  --font-body: 'Outfit', sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+
+  /* Border Radius (Sharp/Comics) */
+  --radius-sm: 0px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+
+  /* Animation */
+  --transition-fast: 0.1s ease-out;
+  --transition-normal: 0.2s ease-out;
+  --transition-spring: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
